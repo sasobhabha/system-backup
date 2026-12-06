@@ -1,0 +1,15 @@
+[Unit]
+RequiresMountsFor=/media/shashwath/subbu
+Description=m3th AMC10 Web Server
+After=network.target
+
+[Service]
+Type=simple
+User=shashwath
+WorkingDirectory=/media/shashwath/subbu/m3th.ai
+ExecStart=/usr/bin/python3 app.py --port 8080
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

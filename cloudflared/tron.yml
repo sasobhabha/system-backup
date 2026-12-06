@@ -1,0 +1,7 @@
+tunnel: 6c99b2ee-e562-4495-9ce7-a007a6d6f9fe
+credentials-file: /home/shashwath/.cloudflared/6c99b2ee-e562-4495-9ce7-a007a6d6f9fe.json
+
+ingress:
+  - hostname: tron.educhange.app
+    service: http://127.0.0.1:4188
+  - service: http_status:404

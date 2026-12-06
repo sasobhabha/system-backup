@@ -1,0 +1,7 @@
+tunnel: 3154bce8-3ace-47c1-aaac-fc84acf54981
+credentials-file: /home/shashwath/.cloudflared/3154bce8-3ace-47c1-aaac-fc84acf54981.json
+
+ingress:
+  - hostname: m3th.educhange.app
+    service: http://localhost:8080
+  - service: http_status:404

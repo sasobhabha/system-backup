@@ -1,0 +1,7 @@
+tunnel: c0bdaeab-2904-4026-8e5e-984049630534
+credentials-file: /home/shashwath/.cloudflared/c0bdaeab-2904-4026-8e5e-984049630534.json
+
+ingress:
+  - hostname: parkinsgone.educhange.app
+    service: http://localhost:8000
+  - service: http_status:404

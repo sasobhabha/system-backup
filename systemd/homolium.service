@@ -1,0 +1,18 @@
+[Unit]
+Description=Homolium Web & API Server
+RequiresMountsFor=/media/shashwath/subbu
+After=network.target media-shashwath-subbu.mount
+
+[Service]
+Type=simple
+User=shashwath
+WorkingDirectory=/media/shashwath/subbu/Homolium
+Environment=HOST=127.0.0.1
+Environment=PORT=8001
+ExecStart=/usr/bin/python3 app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+Alias=gutsafe.service

@@ -1,0 +1,7 @@
+tunnel: 77fb9e96-d1eb-465b-8414-0fc0fc4748b8
+credentials-file: /home/shashwath/.cloudflared/77fb9e96-d1eb-465b-8414-0fc0fc4748b8.json
+
+ingress:
+  - hostname: metabolight.educhange.app
+    service: http://127.0.0.1:10000
+  - service: http_status:404

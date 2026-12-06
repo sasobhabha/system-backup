@@ -1,0 +1,15 @@
+[Unit]
+RequiresMountsFor=/media/shashwath/subbu
+Description=Parkinsgone Server
+After=network.target
+
+[Service]
+Type=simple
+User=shashwath
+WorkingDirectory=/media/shashwath/subbu/Parkinsgone
+ExecStart=/usr/bin/python3 server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

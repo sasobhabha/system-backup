@@ -1,0 +1,7 @@
+tunnel: b6d810b2-c69e-4b33-ba99-7abeb3d8d0ea
+credentials-file: /home/shashwath/.cloudflared/b6d810b2-c69e-4b33-ba99-7abeb3d8d0ea.json
+
+ingress:
+  - hostname: ancestral-ai.educhange.app
+    service: http://localhost:8787
+  - service: http_status:404

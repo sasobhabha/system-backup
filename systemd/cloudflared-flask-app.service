@@ -1,0 +1,13 @@
+[Unit]
+Description=Cloudflare Tunnel flask-app-tunnel
+After=network.target
+
+[Service]
+Type=simple
+User=shashwath
+ExecStart=/usr/local/bin/cloudflared tunnel run --token eyJhIjoiMmU3MjFjM2QwZjBkNDJhYjRjN2RkZDdlYWQyMjJiNjMiLCJzIjoiTUxubUNhNWM3YzZXWWk5VkFrYXRndzFiNmdnV04xSFc0TVR3TUtrQTdaMD0iLCJ0IjoiNzdmYjllOTYtZDFlYi00NjViLTg0MTQtMGZjMGZjNDc0OGI4In0=
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

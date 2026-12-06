@@ -1,0 +1,14 @@
+[Unit]
+Description=Cloudflare Tunnel %i
+After=network.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=shashwath
+ExecStart=/usr/local/bin/cloudflared --config /home/shashwath/.cloudflared/%i.yml tunnel run %i
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

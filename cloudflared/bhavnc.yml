@@ -1,0 +1,8 @@
+tunnel: bhavnc
+credentials-file: /home/shashwath/.cloudflared/52bc2aaf-cde0-4921-9a61-5ffdb6ce6030.json
+
+ingress:
+  - hostname: bhavnc.educhange.app
+    service: http://localhost:6080
+  - service: http_status:404
+

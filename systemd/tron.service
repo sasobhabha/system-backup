@@ -1,0 +1,15 @@
+[Unit]
+RequiresMountsFor=/media/shashwath/subbu
+Description=Tron Ares Mode Web Server
+After=network.target
+
+[Service]
+Type=simple
+User=shashwath
+WorkingDirectory=/media/shashwath/subbu/ares-mode/dist
+ExecStart=/usr/bin/python3 -m http.server 4188 --bind 127.0.0.1
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

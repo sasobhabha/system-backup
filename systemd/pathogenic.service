@@ -1,0 +1,15 @@
+[Unit]
+RequiresMountsFor=/media/shashwath/subbu
+Description=Pathogenic Godot Web Server
+After=network.target
+
+[Service]
+Type=simple
+User=shashwath
+WorkingDirectory=/media/shashwath/subbu/Pathogenic
+ExecStart=/usr/bin/python3 /media/shashwath/subbu/Pathogenic/tools/web_serve.py -d /media/shashwath/subbu/Pathogenic/rebuilt_web/web -p 8060 --bind 127.0.0.1
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

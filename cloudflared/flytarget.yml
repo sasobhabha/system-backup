@@ -1,0 +1,7 @@
+tunnel: efb8839a-1f3f-48a4-b928-236060769d40
+credentials-file: /home/shashwath/.cloudflared/efb8839a-1f3f-48a4-b928-236060769d40.json
+
+ingress:
+  - hostname: flytarget.educhange.app
+    service: http://localhost:8090
+  - service: http_status:404

@@ -1,0 +1,16 @@
+[Unit]
+RequiresMountsFor=/media/shashwath/subbu
+Description=Metabolight Flask Service
+After=network.target
+
+[Service]
+Type=simple
+User=shashwath
+WorkingDirectory=/media/shashwath/subbu/Metabolight
+ExecStart=/usr/bin/python3 app.py
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

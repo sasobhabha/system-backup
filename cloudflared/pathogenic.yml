@@ -1,0 +1,7 @@
+tunnel: 7985941e-186d-48c8-9ff6-57cf09d7e9f1
+credentials-file: /home/shashwath/.cloudflared/7985941e-186d-48c8-9ff6-57cf09d7e9f1.json
+
+ingress:
+  - hostname: pathogenic.educhange.app
+    service: http://localhost:8060
+  - service: http_status:404
